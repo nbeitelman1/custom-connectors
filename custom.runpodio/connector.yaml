@@ -1,0 +1,5 @@
+id: "custom.runpodio"
+title: "Runpodio"
+description: "Use Runpodio through its registered API."
+include_in_prompt: true
+require_auth: true

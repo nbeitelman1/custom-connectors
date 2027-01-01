@@ -1,0 +1,5 @@
+id: "custom.thatapp"
+title: "Thatapp"
+description: "Use Thatapp through its registered API."
+include_in_prompt: true
+require_auth: true
